@@ -1,0 +1,27 @@
+feature,shap_importance,display_name
+failed_payment_count,1.2388281,Failed Payments
+recency_days,0.8439828,Days Since Last Purchase
+tenure_days,0.27929363,Customer Tenure (days)
+days_since_last_login,0.14024463,Days Since Last Login
+total_logins,0.119767025,Total Logins
+logins_last_90d,0.118814714,Logins (Last 90 Days)
+revenue_last_90d,0.11832231,Revenue (Last 90 Days)
+purchase_frequency,0.11194179,Purchase Frequency
+avg_features_used,0.10050199,Avg Features Used
+company_size,0.09997215,Company Size
+complaint_rate,0.09983044,Monthly Complaint Rate
+avg_monthly_logins,0.091410555,Avg Monthly Logins
+avg_resolution_hours,0.08671359,Avg Resolution Time (hrs)
+avg_session_duration,0.084742434,Avg Session Duration (min)
+avg_csat,0.08022225,Avg CSAT Score
+engagement_score,0.07049727,Engagement Score
+mrr,0.065625735,Monthly Recurring Revenue
+avg_order_value,0.06529245,Avg Order Value
+high_priority_tickets,0.063906804,High-Priority Tickets
+ticket_count,0.06012252,Support Ticket Count
+total_revenue,0.059011836,Total Revenue
+revenue_per_day,0.05470273,Revenue per Day
+negative_sentiment_count,0.035012417,Negative Sentiment Events
+contract_tier,0.02243477,Contract Type
+tickets_last_90d,0.013416113,Tickets (Last 90 Days)
+plan_tier,0.0,Plan Tier

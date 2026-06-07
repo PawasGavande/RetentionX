@@ -1,0 +1,6 @@
+strategy_id,strategy_name,strategy_icon,customers_targeted,customers_retained,cumulative_revenue_saved,total_cost,net_revenue,roi_percent,churn_rate_improvement,baseline_churn_rate,new_churn_rate
+feature_adoption,Feature Adoption Drive,🚀,1159,254,434419.54,9272.0,425147.54,4585.3,5.08,27.28,22.2
+loyalty_program,Loyalty Rewards Program,⭐,1227,343,527750.8,25821.22,501929.58,1943.9,6.86,27.28,20.42
+cs_outreach,Customer Success Outreach,📞,818,343,625357.22,36810.0,588547.22,1598.9,6.86,27.28,20.42
+discount_campaign,20% Discount Campaign,💰,1023,327,465046.86,31787.08,433259.78,1363.0,6.54,27.28,20.74
+combined_premium,Premium Retention Bundle,💎,954,553,798446.7,89564.99,708881.71,791.5,11.06,27.28,16.22
